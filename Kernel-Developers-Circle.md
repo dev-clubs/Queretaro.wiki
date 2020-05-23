@@ -1,1 +1,0 @@
-Programamos Java, Kotlin y otras tecnologías relacionadas a Kernels.
