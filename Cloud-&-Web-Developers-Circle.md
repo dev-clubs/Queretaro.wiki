@@ -1,1 +1,0 @@
-Programamos Docker, APIs, Front-end y todas las tecnologías relacionadas con web.
