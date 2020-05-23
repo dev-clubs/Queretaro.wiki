@@ -1,1 +1,0 @@
-Programamos CGI, VR, AR
